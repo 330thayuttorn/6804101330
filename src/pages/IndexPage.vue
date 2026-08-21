@@ -20,7 +20,7 @@
           val => val > 0 && val < 100 || 'Please type a real age'
         ]"
       />
-      <q-toggle v-model="accept" label="I accept the license and terms" />
+      <q-toggle v-model="accept" label="I accept the license and terms (我接受许可和条款语言)" />
       <div>
         <q-btn label="SUBMIT" type="submit" color="primary" />
         <q-btn label="RESET" type="reset" color="primary" flat class="q-ml-sm" />
