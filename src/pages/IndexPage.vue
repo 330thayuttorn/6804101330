@@ -4,8 +4,8 @@
       <q-input 
         v-model="name" 
         filled 
-        label="Your name *" 
-        hint="Name and surname" 
+        label="Your name (ชื่อ-สกุล) *" 
+        hint="name *" 
         lazy-rules
         :rules="[ val => val && val.length > 0 || 'Please type something']"
       />
@@ -13,7 +13,7 @@
         v-model="age" 
         filled 
         type="number" 
-        label="Your age *" 
+        label="Your age (อายุ) *" 
         lazy-rules
         :rules="[
           val => val !== null && val !== '' || 'Please type your age',
